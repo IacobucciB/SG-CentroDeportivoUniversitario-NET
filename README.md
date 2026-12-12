@@ -2,7 +2,7 @@
 
 Sistema de gestión de eventos deportivos universitarios (usuarios, eventos con cupo, reservas y asistencia) en **C# / .NET 8**, **Blazor Server** y **SQLite (EF Core)**, organizado con **Clean Architecture**.
 
-> **TODO:** contexto del proyecto (materia, institución, año) y mi rol dentro del equipo. Ninguno de los dos datos surge del repositorio.
+Proyecto colaborativo de la Facultad de Informática de la UNLP, desarrollado por [IacobucciB](https://github.com/IacobucciB), [NemeNull](https://github.com/NemeNull), [Lucas-Rodriguez00](https://github.com/Lucas-Rodriguez00) e [InfinioKneza](https://github.com/InfinioKneza).
 
 ---
 
@@ -222,7 +222,7 @@ Detalles a tener en cuenta:
 
 ## English (short version)
 
-**University Sports Center Management System**: manages users, sports events with limited capacity, bookings and attendance. Built with **C# / .NET 8, Blazor Server and SQLite (EF Core)** following **Clean Architecture**.
+**University Sports Center Management System**: manages users, sports events with limited capacity, bookings and attendance. Built with **C# / .NET 8, Blazor Server and SQLite (EF Core)** following **Clean Architecture**. It is a collaborative project from the School of Computer Science (Facultad de Informática) at UNLP, by the four contributors listed above.
 
 - **Architecture.** `CentroEventos.Aplicacion` is the core: entities, domain exceptions, validators, 18 use cases and the repository/service interfaces, with no external packages. `CentroEventos.Repositorios` implements the repositories with EF Core + SQLite (plus an alternative plain-text implementation). `CentroEventos.UI` is a Blazor Server app whose `Program.cs` acts as the composition root.
 - **Business logic.** Each use case runs authorization → validation → repository-backed rules → persistence. Rules include booking capacity, duplicate bookings, blocking deletion of events with bookings or of people with events or bookings, and granting full permissions to the first registered user.
