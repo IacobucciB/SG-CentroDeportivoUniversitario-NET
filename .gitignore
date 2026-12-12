@@ -1,3 +1,5 @@
 # Ignora carpetas obj y bin en cualquier parte del proyecto
 **/[Oo]bj/
 **/[Bb]in/
+# Base SQLite local (se crea al iniciar la app)
+CentroEventos.db*
